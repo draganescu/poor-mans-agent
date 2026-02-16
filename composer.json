@@ -1,0 +1,20 @@
+{
+    "name": "makeitso/makeitso",
+    "description": "AI agent for WordPress administration",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=7.4",
+        "wordpress/wp-ai-client": "^0.2",
+        "wordpress/anthropic-ai-provider": "^1.0",
+        "wordpress/openai-ai-provider": "^1.0",
+        "wordpress/google-ai-provider": "^1.0"
+    },
+    "autoload": {
+        "classmap": ["includes/"]
+    },
+    "config": {
+        "vendor-dir": "vendor",
+        "optimize-autoloader": true
+    }
+}
